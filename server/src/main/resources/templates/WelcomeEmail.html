@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome</title>
+</head>
+<body style="margin:0; padding:0; font-family: Arial, sans-serif; background-color:#f4f4f4;">
+
+<table align="center" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px; background:#ffffff; margin-top:40px; border-radius:8px; overflow:hidden;">
+
+    <!-- Header -->
+    <tr>
+        <td style="background:linear-gradient(90deg,#4CAF50,#66BB6A); padding:20px; text-align:center; color:#ffffff;">
+            <h2 style="margin:0;">Authify</h2>
+        </td>
+    </tr>
+
+    <!-- Body -->
+    <tr>
+        <td style="padding:30px; text-align:center;">
+            <h3 style="margin-bottom:10px;">Welcome 🎉</h3>
+
+            <p style="color:#555; font-size:16px;">
+                Hello <span th:text="${name}">User</span>,
+            </p>
+
+            <p style="color:#555;">
+                Thank you for registering with <b>Authify</b>.
+                Your account has been created successfully.
+            </p>
+
+            <p style="color:#777; font-size:14px; margin-top:20px;">
+                You can now log in and start using our platform.
+            </p>
+
+            <!-- Button -->
+            <div style="margin-top:25px;">
+                <a href="http://localhost:5173"
+                   style="background:#4CAF50; color:#ffffff; padding:12px 20px; text-decoration:none; border-radius:5px; display:inline-block;">
+                    Go to App
+                </a>
+            </div>
+        </td>
+    </tr>
+
+    <!-- Footer -->
+    <tr>
+        <td style="background:#f9f9f9; padding:15px; text-align:center; font-size:12px; color:#999;">
+            © 2026 Authify. All rights reserved.
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>
